@@ -1,0 +1,27 @@
+{
+  "name": "Miss You 💗",
+  "short_name": "MissYou",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e0836",
+  "theme_color": "#d81b60",
+  "description": "Send a one-tap miss-you alert with a call-like vibration.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/badge-72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ]
+}

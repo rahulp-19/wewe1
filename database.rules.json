@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "miss-you": {
+      "tokens": {
+        "$userId": {
+          ".read": true,
+          ".write": "$userId === 'Rahul' || $userId === 'Nikki'",
+          ".validate": "newData.hasChildren(['token', 'updatedAt']) && newData.child('token').isString() && newData.child('token').val().length > 20"
+        }
+      },
+      "events": {
+        "$eventId": {
+          ".read": true,
+          ".write": "newData.hasChildren(['sender', 'receiver', 'createdAt']) && (newData.child('sender').val() === 'Rahul' || newData.child('sender').val() === 'Nikki') && (newData.child('receiver').val() === 'Rahul' || newData.child('receiver').val() === 'Nikki') && newData.child('sender').val() !== newData.child('receiver').val()"
+        }
+      }
+    }
+  }
+}

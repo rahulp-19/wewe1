@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reindeer Construction | Jorhat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#064e3b', // emerald-900
+                        secondary: '#111827', // gray-900
+                        accent: '#f59e0b', // amber-500
+                        light: '#f8fafc', // slate-50
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #064e3b;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #042f2e;
+        }
+
+        body {
+            background-color: #f8fafc;
+            overflow-x: hidden;
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<meta name="theme-color" content="#d81b60" />
+<meta name="description" content="Miss You 💗 - one tap to tell your favorite person you miss them." />
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" />
+<title>Miss You 💗</title>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
+<main class="app-shell">
+    <section class="card romantic-card">
+        <p class="eyebrow">PWA • Push • Realtime</p>
+        <h1>Miss You 💗</h1>
+        <p class="subtitle">One tap sends a call-like “I miss you” nudge.</p>
+
+        <div class="user-switch" role="group" aria-label="Select user">
+            <button class="user-btn" data-user="Rahul" type="button">Rahul</button>
+            <button class="user-btn" data-user="Nikki" type="button">Nikki</button>
+        </div>
+
+        <div class="actions">
+            <button id="enableNotificationsBtn" class="secondary" type="button">Enable Notifications</button>
+            <button id="missYouBtn" class="primary" type="button">Miss You 💗</button>
+        </div>
+
+        <p id="statusText" class="status">Initializing…</p>
+        <button id="installBtn" class="install-btn hidden" type="button">Install App</button>
+    </section>
+
+    <div class="hearts" aria-hidden="true">
+        <span>💗</span><span>💖</span><span>💘</span><span>💕</span><span>💓</span>
+    </div>
+</main>
+
+<!-- Firebase Hosting serves init.js with your project config (no hardcoded secrets in frontend). -->
+<script src="/__/firebase/9.23.0/firebase-app-compat.js"></script>
+<script src="/__/firebase/9.23.0/firebase-database-compat.js"></script>
+<script src="/__/firebase/9.23.0/firebase-messaging-compat.js"></script>
+<script src="/__/firebase/init.js"></script>
+<script src="app.js"></script>
+</body>
+
+</html>

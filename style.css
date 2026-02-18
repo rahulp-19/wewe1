@@ -1,0 +1,184 @@
+:root {
+    --pink-1: #ff9ac2;
+    --pink-2: #ff6392;
+    --pink-3: #d81b60;
+    --bg-1: #1e0836;
+    --bg-2: #3f0d65;
+    --text: #fff4fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--text);
+    background: radial-gradient(circle at 10% 10%, #5e1a9e 0%, var(--bg-1) 35%, #140321 100%);
+    overflow: hidden;
+}
+
+.app-shell {
+    min-height: 100vh;
+    padding: 1rem;
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    position: relative;
+    width: min(420px, 100%);
+    border-radius: 28px;
+    padding: 1.2rem;
+    backdrop-filter: blur(9px);
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.06));
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
+
+.eyebrow {
+    margin: 0;
+    opacity: 0.75;
+    font-size: 0.85rem;
+}
+
+h1 {
+    margin: 0.2rem 0;
+    font-size: 2rem;
+}
+
+.subtitle {
+    margin: 0 0 1rem;
+    opacity: 0.9;
+}
+
+.user-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.user-btn,
+.actions button,
+.install-btn {
+    appearance: none;
+    border: 0;
+    border-radius: 999px;
+    padding: 0.85rem 1rem;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.user-btn {
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-btn.active {
+    background: linear-gradient(120deg, var(--pink-2), var(--pink-3));
+    box-shadow: 0 10px 25px rgba(216, 27, 96, 0.42);
+}
+
+.actions {
+    display: grid;
+    gap: 0.7rem;
+}
+
+.primary {
+    background: linear-gradient(120deg, #ff85b3, #ff2f8e);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(255, 47, 142, 0.48);
+}
+
+.secondary,
+.install-btn {
+    background: rgba(255, 255, 255, 0.16);
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.status {
+    margin-top: 0.9rem;
+    min-height: 1.4rem;
+    font-size: 0.92rem;
+    opacity: 0.9;
+}
+
+.hidden {
+    display: none;
+}
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+
+.hearts span {
+    position: absolute;
+    bottom: -20px;
+    animation: floatUp 8s linear infinite;
+    font-size: 1.3rem;
+    opacity: 0.75;
+}
+
+.hearts span:nth-child(1) {
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.hearts span:nth-child(2) {
+    left: 30%;
+    animation-delay: 1.3s;
+}
+
+.hearts span:nth-child(3) {
+    left: 48%;
+    animation-delay: 2.6s;
+}
+
+.hearts span:nth-child(4) {
+    left: 67%;
+    animation-delay: 4s;
+}
+
+.hearts span:nth-child(5) {
+    left: 85%;
+    animation-delay: 5.2s;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-110vh) scale(1.4);
+        opacity: 0;
+    }
+}
+
+@media (min-width: 768px) {
+    .card {
+        padding: 1.6rem;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+}
